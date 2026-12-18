@@ -122,10 +122,3 @@ def run_live_gcs():
 
 if __name__ == "__main__":
     run_live_gcs()
-
-def arrow(
-    arrow_len = 15
-    head_x = int(dx + arrow_len * math.cos(math.radians(current_yaw)))
-    head_y = int(dy + arrow_len * math.sin(math.radians(current_yaw)))
-    cv2.arrowedLine(display_img, (dx, dy), (head_x, head_y), (0, 255, 0), 2, tipLength=0.3)
-)
