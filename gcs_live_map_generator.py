@@ -125,5 +125,5 @@ if __name__ == "__main__":
 
 
 def update_map(self, x, y, yaw, sensor_offset_deg, distance):
-        if distance >= 3.8 or distance <= 0.15:
-            return  # Filter noisy readings
+    if distance >= 3.8 or distance <= 0.15:
+        return 
