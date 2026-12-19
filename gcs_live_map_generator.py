@@ -122,3 +122,8 @@ def run_live_gcs():
 
 if __name__ == "__main__":
     run_live_gcs()
+
+
+def update_map(self, x, y, yaw, sensor_offset_deg, distance):
+        if distance >= 3.8 or distance <= 0.15:
+            return  # Filter noisy readings
